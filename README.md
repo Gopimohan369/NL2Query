@@ -232,7 +232,7 @@ streamlit run app/ui.py
 
 The application loads the bundled hospital operations dataset when no files are uploaded.
 
-Sample data is associated with my [Hospital Ops Analytics](https://github.com/Harshith-G-M/Hospital-ops-analytics) project.
+Sample data is associated with my [Hospital Ops Analytics]( https://github.com/Gopimohan369/NL2Query.git) project.
 
 ## What to Try
 
