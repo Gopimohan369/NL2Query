@@ -196,7 +196,7 @@ ollama pull gemma3:4b
 ### 2. Clone the repository
 
 ```bash
-git clone https://github.com/Harshith-G-M/LocalNL2Query.git
+git clone https://github.com/Gopimohan369/NL2Query.git
 cd LocalNL2Query
 ```
 
@@ -232,7 +232,7 @@ streamlit run app/ui.py
 
 The application loads the bundled hospital operations dataset when no files are uploaded.
 
-Sample data is associated with my [Hospital Ops Analytics]( https://github.com/Gopimohan369/NL2Query.git) project.
+Sample data is associated with my [Hospital Ops Analytics](https://github.com/Gopimohan369/Hospital-Ops-Analytics.git) project.
 
 ## What to Try
 
